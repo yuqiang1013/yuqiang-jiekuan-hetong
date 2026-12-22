@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yuqiang-jiekuan-hetong.pages.dev/sitemap.xml
